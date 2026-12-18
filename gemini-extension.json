@@ -2,7 +2,7 @@
   "name": "buddysensors",
   "version": "1.1.0",
   "description": "Check and manage BuddySensors home devices: oil and salt cameras, power alerts, air quality.",
-  "contextFileName": "GEMINI.md",
+  "contextFileName": "rules/GEMINI.md",
   "mcpServers": {
     "buddysensors": {
       "httpUrl": "https://mcp.buddysensors.com/mcp",
