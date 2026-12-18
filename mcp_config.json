@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "buddysensors": {
+      "serverUrl": "https://mcp.buddysensors.com/mcp"
+    }
+  }
+}
